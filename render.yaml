@@ -3,9 +3,5 @@ services:
     name: odoo18
     env: docker
     plan: free
-    autoDeploy: true
-    healthCheckPath: /
-    ports:
-      - 8069
-
+    dockerCommand: docker compose up
 
